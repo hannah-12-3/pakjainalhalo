@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Kontak — Mental Health Awareness</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="site">
+  <header>
+    <div class="logo">MH</div>
+    <nav>
+      <a href="index.html">Beranda</a>
+      <a href="about.html">Tentang</a>
+      <a href="resources.html">Sumber</a>
+      <a href="contact.html" aria-current="true">Kontak</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h2>Hubungi Kami</h2>
+    <form onsubmit="event.preventDefault(); alert('Pesan terkirim (demo).');">
+      <label>Nama</label><br>
+      <input type="text" required style="width:100%;padding:0.6rem;border-radius:8px;margin-bottom:1rem"><br>
+      <label>Pesan</label><br>
+      <textarea required style="width:100%;padding:0.6rem;border-radius:8px;height:120px;margin-bottom:1rem"></textarea><br>
+      <button class="btn btn-primary" type="submit">Kirim</button>
+      <button class="btn btn-secondary" type="reset">Reset</button>
+    </form>
+  </main>
+
+  <footer>
+    © <span id="year"></span> Mental Health Awareness
+  </footer>
+</div>
+<script>document.getElementById("year").textContent=new Date().getFullYear()</script>
+</body>
+</html>
